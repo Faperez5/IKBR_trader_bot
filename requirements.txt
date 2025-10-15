@@ -1,0 +1,19 @@
+# IBKR Data Collection System - Requirements
+# Python 3.8+
+
+# Core dependencies
+ib_async>=0.9.86
+polars>=0.20.0
+nest_asyncio>=1.6.0
+
+# Optional dependencies
+pyarrow>=14.0.0  # For Parquet file support with Polars
+
+# Development dependencies (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+matplotlib>=3.8.0  # For data visualization
+
+# Note: Ensure you have TWS (Trader Workstation) or IB Gateway installed and running
+# Download from: https://www.interactivebrokers.com/en/trading/tws.php
+

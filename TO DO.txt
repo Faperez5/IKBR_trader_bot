@@ -1,0 +1,3 @@
+- Consolidate an API that exctracts market data on domemand
+- Incorporate a system to visualize data
+- Include AI to learn and make bets
